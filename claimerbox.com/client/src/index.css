@@ -39,8 +39,6 @@ code { background: #1f2937; padding: 0.15rem 0.4rem; border-radius: 4px; font-si
   padding: 0.55rem 1rem; border-radius: 8px; cursor: pointer; font-weight: 600;
 }
 .tab.active { background: var(--primary); color: #fff; }
-.tab-panel { display: none; flex-direction: column; gap: 1.25rem; }
-.tab-panel.active { display: flex; }
 
 .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 1.25rem; }
 .card-header { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; }
@@ -81,7 +79,6 @@ th { color: var(--muted); font-size: 0.78rem; text-transform: uppercase; }
 .alert { margin-top: 0.85rem; padding: 0.75rem 1rem; border-radius: 8px; font-size: 0.88rem; }
 .alert.ok { background: rgba(16,185,129,0.15); color: #6ee7b7; }
 .alert.err { background: rgba(239,68,68,0.15); color: #fca5a5; }
-.hidden { display: none !important; }
 
 .explorer-grid { display: grid; grid-template-columns: 280px 1fr; gap: 1.25rem; }
 @media (max-width: 768px) { .explorer-grid { grid-template-columns: 1fr; } }

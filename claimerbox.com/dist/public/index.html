@@ -1,126 +1,13 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ClaimerBox DB Studio — Node.js + MySQL</title>
-  <link rel="stylesheet" href="/styles.css" />
-</head>
-<body>
-  <div class="app-shell">
-    <header class="topbar">
-      <div>
-        <h1>ClaimerBox DB Studio</h1>
-        <p class="muted">Panel de administración, CRUD completo, explorador y consola SQL</p>
-      </div>
-      <div class="health-pill" id="healthPill">
-        <span class="dot" id="healthDot"></span>
-        <span id="healthText">Verificando conexión...</span>
-        <button class="btn btn-sm btn-secondary" id="btnRefreshHealth">Reprobar</button>
-      </div>
-    </header>
-
-    <nav class="tabs">
-      <button class="tab active" data-tab="crud">CRUD Usuarios</button>
-      <button class="tab" data-tab="explorer">Explorador de BD</button>
-      <button class="tab" data-tab="sql">Consola SQL</button>
-    </nav>
-
-    <!-- TAB 1: CRUD -->
-    <section id="tab-crud" class="tab-panel active">
-      <div class="card">
-        <h2 id="formTitle">Agregar Usuario</h2>
-        <form id="userForm" class="form-grid">
-          <input type="hidden" id="userId" />
-          <div>
-            <label for="nombre">Nombre *</label>
-            <input type="text" id="nombre" placeholder="Ej. Juan Pérez" required />
-          </div>
-          <div>
-            <label for="usuario">Usuario *</label>
-            <input type="text" id="usuario" placeholder="Ej. jperez" required />
-          </div>
-          <div>
-            <label for="telefono">Teléfono *</label>
-            <input type="text" id="telefono" placeholder="Ej. +1 555 123 4567" required />
-          </div>
-          <div>
-            <label for="email">Email</label>
-            <input type="email" id="email" placeholder="correo@ejemplo.com" />
-          </div>
-          <div>
-            <label for="estado">Estado</label>
-            <select id="estado">
-              <option value="activo">Activo</option>
-              <option value="inactivo">Inactivo</option>
-            </select>
-          </div>
-          <div class="form-actions">
-            <button type="submit" class="btn btn-primary" id="btnSaveUser">Guardar</button>
-            <button type="button" class="btn btn-secondary hidden" id="btnCancelEdit">Cancelar</button>
-          </div>
-        </form>
-        <div id="crudAlert" class="alert hidden"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-header">
-          <h2>Registros en <code>usuarios_test</code></h2>
-          <div class="search-box">
-            <input type="text" id="searchInput" placeholder="Buscar por nombre, usuario, teléfono..." />
-            <button class="btn btn-secondary" id="btnSearch">Buscar</button>
-          </div>
-        </div>
-        <div class="table-wrap">
-          <table>
-            <thead>
-              <tr>
-                <th>ID</th>
-                <th>Nombre</th>
-                <th>Usuario</th>
-                <th>Teléfono</th>
-                <th>Email</th>
-                <th>Estado</th>
-                <th>Acciones</th>
-              </tr>
-            </thead>
-            <tbody id="usersTableBody"></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 2: EXPLORADOR DE BD -->
-    <section id="tab-explorer" class="tab-panel">
-      <div class="explorer-grid">
-        <div class="card">
-          <div class="card-header">
-            <h2>Tablas en BD</h2>
-            <button class="btn btn-sm btn-secondary" id="btnLoadTables">Actualizar</button>
-          </div>
-          <ul id="tablesList" class="tables-list"></ul>
-        </div>
-        <div class="card">
-          <h2 id="selectedTableTitle">Selecciona una tabla</h2>
-          <div id="tableDetails" class="muted">Haz clic en cualquier tabla de la izquierda para ver su estructura y registros.</div>
-        </div>
-      </div>
-    </section>
-
-    <!-- TAB 3: CONSOLA SQL -->
-    <section id="tab-sql" class="tab-panel">
-      <div class="card">
-        <h2>Consola SQL Directa</h2>
-        <p class="muted" style="margin-bottom: 0.75rem;">Ejecuta consultas <code>SELECT</code>, <code>SHOW TABLES</code>, <code>INSERT</code>, <code>UPDATE</code> o <code>DELETE</code> directamente sobre tu base de datos.</p>
-        <textarea id="sqlInput" rows="5" placeholder="SELECT * FROM usuarios_test ORDER BY id DESC LIMIT 20;">SELECT * FROM usuarios_test ORDER BY id DESC LIMIT 20;</textarea>
-        <div style="margin-top: 0.75rem; display: flex; gap: 0.75rem; align-items: center;">
-          <button class="btn btn-primary" id="btnRunSql">Ejecutar Consulta</button>
-          <span id="sqlMeta" class="muted"></span>
-        </div>
-        <div id="sqlResult" class="table-wrap" style="margin-top: 1rem;"></div>
-      </div>
-    </section>
-  </div>
-  <script src="/app.js"></script>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ClaimerBox DB Studio — React + Node.js</title>
+    <script type="module" crossorigin src="/assets/index-DA5Lfzke.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-COc8hR9b.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
 </html>
